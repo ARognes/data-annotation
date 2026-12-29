@@ -1,0 +1,5 @@
+# Allowlist: everything else here is private
+*
+!.gitignore
+!README.md
+!da-setup.sh
